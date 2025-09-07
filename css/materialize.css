@@ -1,0 +1,51 @@
+/* materialize.css - Simple pretty page styling */
+
+body {
+    background: linear-gradient(135deg, #e0eafc 0%, #cfdef3 100%);
+    font-family: 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 600px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(44, 62, 80, 0.12);
+    padding: 40px 32px;
+}
+
+h1 {
+    color: #1976d2;
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    text-align: center;
+    font-weight: 700;
+}
+
+p {
+    color: #444;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.button {
+    display: inline-block;
+    background: #1976d2;
+    color: #fff;
+    padding: 12px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 1rem;
+    margin-top: 24px;
+    transition: background 0.2s;
+    box-shadow: 0 2px 8px rgba(25, 118, 210, 0.08);
+}
+
+.button:hover {
+    background: #1565c0;
+}
